@@ -1,0 +1,31 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "header"
+    },
+    {
+      "type": "input_statement",
+      "name": "body"
+    }
+  ],
+  "inputsInline": false,
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": "#872727",
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+	  "<value name=\"header\"><block type=\"ra_custom_code\"><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "inputs": [
+      "header"
+    ],
+    "statements": [
+      {
+        "name": "body",
+        "disable_local_variables": false
+      }
+    ]
+  }
+}

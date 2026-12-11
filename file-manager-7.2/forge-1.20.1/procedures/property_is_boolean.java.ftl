@@ -1,0 +1,2 @@
+<#assign fmVar = field$VAR?replace("local:", "")?replace("global:", "${JavaModName}Variables.")>
+(${fmVar}.get(${input$name}) instanceof com.google.gson.JsonPrimitive && ${fmVar}.get(${input$name}).getAsJsonPrimitive().isBoolean())

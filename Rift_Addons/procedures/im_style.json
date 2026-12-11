@@ -1,0 +1,41 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "style",
+      "options": [
+        [
+          "Bold",
+          "Bold"
+        ],
+        [
+          "Italic",
+          "Italic"
+        ],
+        [
+          "Strikethrough",
+          "Strikethrough"
+        ],
+        [
+          "Underlined",
+          "Underlined"
+        ],
+        [
+          "Obfuscated",
+          "Obfuscated"
+        ]
+      ]
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+    ],
+    "fields": [
+      "style"
+    ]
+  }
+}

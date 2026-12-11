@@ -1,0 +1,22 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "path",
+      "check": "String"
+    }
+  ],
+  "output": "File",
+  "inputsInline": true,
+  "colour": 270,
+  "mcreator": {
+    "group": "file",
+    "toolbox_id": "file_manager_data",
+    "toolbox_init": [
+      "<value name=\"path\"><block type=\"text\"><field name=\"TEXT\">path</field></block></value>"
+    ],
+    "inputs": [
+      "path"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "code"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "tooltip": "obfuscate(ObfuscateMode.RANDOM, speed)",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+      "<value name=\"code\"><block type=\"ra_custom_code\"><field name=\"code\">0.5f</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "inputs": [
+      "code"
+    ]
+  }
+}

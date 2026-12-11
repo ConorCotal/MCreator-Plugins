@@ -1,0 +1,18 @@
+---
+forge-1.20.1:
+  gradle: |
+    repositories {
+      maven {
+          url = "https://cursemaven.com"
+            content {
+                  includeGroup "curse.maven"
+            }
+      }
+    }
+    
+    dependencies {
+      modImplementation "curse.maven:platform-997634:9318515"
+      modImplementation "curse.maven:vanillabackport-417430:9318528"
+    }
+
+name: "Vanilla Backport"

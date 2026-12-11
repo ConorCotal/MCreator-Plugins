@@ -1,0 +1,13 @@
+{
+  "id": "unsaved_tabs",
+  "weight": 1000,
+  "javaplugin": "net.conor.unsavedtabs.Launcher",
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "Unsaved Changes in Tabs",
+    "version": "1.0",
+    "description": "Marks open mod element tabs that have unsaved changes."
+  }
+}

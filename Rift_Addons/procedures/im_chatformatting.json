@@ -1,0 +1,109 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "formatting",
+      "options": [
+        [
+          "BLACK",
+          "BLACK"
+        ],
+        [
+          "DARK_BLUE",
+          "DARK_BLUE"
+        ],
+        [
+          "DARK_GREEN",
+          "DARK_GREEN"
+        ],
+        [
+          "DARK_AQUA",
+          "DARK_AQUA"
+        ],
+        [
+          "DARK_RED",
+          "DARK_RED"
+        ],
+        [
+          "DARK_PURPLE",
+          "DARK_PURPLE"
+        ],
+        [
+          "GOLD",
+          "GOLD"
+        ],
+        [
+          "GRAY",
+          "GRAY"
+        ],
+        [
+          "DARK_GRAY",
+          "DARK_GRAY"
+        ],
+        [
+          "BLUE",
+          "BLUE"
+        ],
+        [
+          "GREEN",
+          "GREEN"
+        ],
+        [
+          "AQUA",
+          "AQUA"
+        ],
+        [
+          "RED",
+          "RED"
+        ],
+        [
+          "LIGHT_PURPLE",
+          "LIGHT_PURPLE"
+        ],
+        [
+          "YELLOW",
+          "YELLOW"
+        ],
+        [
+          "WHITE",
+          "WHITE"
+        ],
+        [
+          "OBFUSCATED",
+          "OBFUSCATED"
+        ],
+        [
+          "BOLD",
+          "BOLD"
+        ],
+        [
+          "STRIKETHROUGH",
+          "STRIKETHROUGH"
+        ],
+        [
+          "UNDERLINE",
+          "UNDERLINE"
+        ],
+        [
+          "ITALIC",
+          "ITALIC"
+        ],
+        [
+          "RESET",
+          "RESET"
+        ]
+      ]
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#21b983",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+    ],
+    "fields": [
+      "formatting"
+    ]
+  }
+}

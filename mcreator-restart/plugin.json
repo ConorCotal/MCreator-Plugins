@@ -1,0 +1,14 @@
+{
+  "id": "mcreator_restart",
+  "weight": 40,
+  "javaplugin": "net.conor.mcreatorrestart.Launcher",
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "MCreator Restart",
+    "version": "1.2",
+    "description": "Restarts MCreator and restores open mod element tabs and their selected pages.",
+    "author": "ConorCotal"
+  }
+}

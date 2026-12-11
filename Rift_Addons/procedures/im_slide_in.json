@@ -1,0 +1,45 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "direction",
+      "options": [
+        [
+          "Up",
+          "Up"
+        ],
+        [
+          "Down",
+          "Down"
+        ],
+        [
+          "Left",
+          "Left"
+        ],
+        [
+          "Right",
+          "Right"
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "duration"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+      "<value name=\"duration\"><block type=\"ra_custom_code\"><field name=\"code\">0.5f</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "inputs": [
+      "duration"
+    ],
+    "fields": [
+      "direction"
+    ]
+  }
+}

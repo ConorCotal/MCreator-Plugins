@@ -1,0 +1,31 @@
+- Zachowano spacje na granicy połączonych bloczków ra_custom_code i zabezpieczono sąsiadujące identyfikatory Java przed sklejeniem.
+- Blok ra_variable generuje teraz przypisanie do zmiennej lokalnej zamiast jej drugiej deklaracji.
+- Blok ra_variable rejestruje zmienną dopiero po podłączeniu do głównego łańcucha procedury.
+- Zmienna z bloku ra_variable jest teraz wpisywana ręcznie i rejestrowana jako lokalna w Blockly.
+- Ustawiono oba wejścia ra_variable jako inline, ponieważ Blockly ustawia ten tryb wspólnie dla wszystkich wejść wartości.
+- Dodano zewnętrzne gniazdo łańcuchowe do bloku ra_variable z opcjonalnym pustym cieniem.
+- Dodano pusty blok-cień jako domyślną wartość opcjonalnego wejścia ra_custom_code.
+- Ustawiono wejście łańcuchowe bloku ra_custom_code jako external.
+- Dodano łańcuchowe wejście wartości do bloku ra_custom_code; kod z połączonego bloku jest dopisywany za tekstem.
+- Ustawiono wejścia Message Creator jako inline.
+- Ustawiono wejścia komórek kodu jako zewnętrzne (external inputs).
+- Usunięto zbędny pusty wiersz z bloków komórek kodu i przywrócono ich układ inline.
+- Naprawiono nakładanie się bloków w flyout Blockly: tłumaczenia zawierają teraz brakujące placeholdery wejść.
+- Przepisano mutator pod Blockly z MCreatora 2026.3; poprawiono zapisywanie i odtwarzanie połączeń oraz pola.
+- Zawężono zgodność pluginu do MCreatora 2026.3, pozostawiając generator Forge 1.20.1 i integracje API.
+- Poprawiono nazwę kategorii Dependencies i etykiety komórek kodu.
+- Dodano layout do wszystkich bloczków mutatora i prostych bloczków bez elementów, aby paleta Blockly nie nakładała ich.
+- Dodano wymiar layoutu dla bloków zależności i prostych bloków bez wejść, aby elementy palety nie nakładały się.
+- Poprawiono układ bloków z powtarzanymi wejściami; wejścia są teraz renderowane osobno w pionie.
+- Naprawiono nakładanie się bloczków mutatora po dodawaniu i usuwaniu powtarzanych wejść.
+
+- Dodałem bloki bibliotek do pluginu:
+	- ItemStack itemstack
+	- BlockState blockstate
+	- Entity entity
+	- LevelAccessor world
+	- double x, y, z
+	- Direction direction
+	
+- Nowy bloczek AND OR XOR == != (Domyślny obsługuje tylko 2 inputy, potrzebujemy więcej)
+	(ps. Jakby co to obecnie obsługuje jeden typ ale i tak wygodniejszy jest to niektórych zadań.)

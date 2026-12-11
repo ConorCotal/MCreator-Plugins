@@ -1,0 +1,53 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "action",
+      "options": [
+        [
+          "=",
+          "=="
+        ],
+        [
+          "≠",
+          "!="
+        ],
+        [
+          "AND",
+          "&&"
+        ],
+        [
+          "OR",
+          "||"
+        ],
+        [
+          "XOR",
+          "^"
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "default"
+    }
+  ],
+  "inputsInline": false,
+  "mutator": "ra_code_mut_mutator",
+  "output": null,
+  "colour": "#3574ce",
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+      "<mutation inputs=\"1\"></mutation>"
+    ],
+    "inputs": [
+      "default"
+    ],
+    "fields": [
+      "action"
+    ],
+    "repeating_inputs": [
+      "entry"
+    ]
+  }
+}

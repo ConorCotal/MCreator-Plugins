@@ -1,0 +1,25 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "entity",
+      "check": "Entity"
+    }
+  ],
+  "inputsInline": true,
+  "output": "Number",
+  "colour": "#5B93A5",
+  "mcreator": {
+    "toolbox_id": "procedurespluscomp",
+    "toolbox_init": [
+    "<value name=\"entity\"><block type=\"entity_from_deps\"></block></value>"
+  ],
+    "inputs": ["entity"],
+    "dependencies": [
+      {
+        "name": "world",
+        "type": "world"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "id": "file-manager",
+  "supportedversions": [
+    2026002,
+    2026003,
+    202600344621
+  ],
+  "info": {
+    "name": "File Manager",
+    "description": "Create and read your files, with support for Forge 1.20.1",
+    "author": "Goldorion, NerdyPuzzle",
+    "version": "7.2"
+  }
+}

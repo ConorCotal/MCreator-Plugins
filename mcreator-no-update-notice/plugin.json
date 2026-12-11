@@ -1,0 +1,14 @@
+{
+  "id": "mcreator_no_update_notice",
+  "weight": 41,
+  "javaplugin": "net.conor.mcreatorupdates.Launcher",
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "Disable MCreator Update Notice",
+    "version": "1.0",
+    "description": "Suppresses MCreator release and patch update notices while keeping plugin notices unchanged.",
+    "author": "ConorCotal"
+  }
+}

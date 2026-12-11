@@ -1,0 +1,14 @@
+{
+  "id": "external_mod_registry",
+  "weight": 5,
+  "javaplugin": "net.conorcotal.externalregistry.Launcher",
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "External Mod Registry",
+    "version": "1.0.0",
+    "description": "Registers external mod blocks and items in MCreator selectors.",
+    "author": "ConorCotal"
+  }
+}

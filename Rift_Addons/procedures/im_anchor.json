@@ -1,0 +1,57 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "type",
+      "options": [
+        [
+          "BOTTOM_CENTER",
+          "BOTTOM_CENTER"
+        ],
+        [
+          "BOTTOM_RIGHT",
+          "BOTTOM_RIGHT"
+        ],
+        [
+          "BOTTOM_LEFT",
+          "BOTTOM_LEFT"
+        ],
+        [
+          "CENTER_CENTER",
+          "CENTER_CENTER"
+        ],
+        [
+          "CENTER_RIGHT",
+          "CENTER_RIGHT"
+        ],
+        [
+          "CENTER_LEFT",
+          "CENTER_LEFT"
+        ],
+        [
+          "TOP_CENTER",
+          "TOP_CENTER"
+        ],
+        [
+          "TOP_RIGHT",
+          "TOP_RIGHT"
+        ],
+        [
+          "TOP_LEFT",
+          "TOP_LEFT"
+        ]
+      ]
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+    ],
+    "fields": [
+      "type"
+    ]
+  }
+}

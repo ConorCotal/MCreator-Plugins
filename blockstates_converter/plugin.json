@@ -1,0 +1,15 @@
+{
+  "id": "blockstates",
+  "weight": 3001,
+  "javaplugin": "net.nerdypuzzle.blockstates.Launcher",
+  "supportedversions": [
+    2026001,
+    2026003
+  ],
+  "info": {
+    "name": "Blockstates",
+    "version": "1.12",
+    "description": "This is only a converter, open a workspace once with it and delete it.",
+    "author": "NerdyPuzzle"
+  }
+}

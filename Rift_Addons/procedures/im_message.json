@@ -1,0 +1,60 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "type",
+      "options": [
+        [
+          "Builder",
+          "builder"
+        ],
+        [
+          "Popup",
+          "popup"
+        ],
+        [
+          "Toast",
+          "toast"
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "settings"
+    },
+    {
+      "type": "field_checkbox",
+      "name": "if_statement",
+      "checked": true
+    }
+  ],
+  "inputsInline": true,
+  "mutator": "ra_code_mut_mutator",
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": "#13ad7b",
+  "mcreator": {
+    "toolbox_id": "im_mess",
+	"dependencies": [
+	  {
+		"name": "entity",
+		"type": "entity"
+	  }
+	],
+    "toolbox_init": [
+      "<mutation inputs=\"1\"></mutation>",
+      "<value name=\"settings\"><block type=\"ra_code_cell_output\" collapsed=\"true\"><mutation inputs=\"3\"></mutation><value name=\"entry0\"><block type=\"ra_custom_code\"><field name=\"code\">5f</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value><value name=\"entry1\"><block type=\"ra_custom_code\" collapsed=\"true\"><field name=\"code\">,</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value><value name=\"entry2\"><block type=\"text\"><field name=\"TEXT\">Message</field></block></value></block></value>",
+	  "<value name=\"entry0\"><block type=\"im_sendserver\" collapsed=\"true\"><value name=\"entity\"><block type=\"ra_custom_code\"><field name=\"code\">player</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value></block></value>"
+    ],
+    "inputs": [
+      "settings"
+    ],
+    "fields": [
+      "type",
+      "if_statement"
+    ],
+    "repeating_inputs": [
+      "entry"
+    ]
+  }
+}

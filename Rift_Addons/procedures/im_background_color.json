@@ -1,0 +1,42 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "type",
+      "options": [
+        [
+          ".backgroundColor",
+          "1"
+        ],
+        [
+          ".borderTopColor",
+          "2"
+        ],
+        [
+          ".borderBottomColor",
+          "3"
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "color"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "tooltip": "Kolor Heksadecymalny.\nFF - Alpha\nRR - RED\nGG - GREEN\nBB - BLUE",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+      "<value name=\"color\"><block type=\"ra_custom_code\"><field name=\"code\">0xFF138a7c</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "inputs": [
+      "color"
+    ],
+    "fields": [
+      "type"
+    ]
+  }
+}

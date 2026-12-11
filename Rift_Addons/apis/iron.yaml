@@ -1,0 +1,20 @@
+forge-1.20.1:
+  gradle: |
+    repositories {
+      maven {
+                url = "https://www.cursemaven.com"
+                content {
+                    includeGroup "curse.maven"
+                }
+            }
+    }
+    
+    dependencies {
+      modImplementation "curse.maven:irons-spells-n-spellbooks-855414:8237094"
+      modImplementation "curse.maven:irons-lib-1492763:8207055"
+      modImplementation "curse.maven:curios-309927:6418456"
+      modImplementation "curse.maven:playeranimator-658587:4587214"
+      modImplementation "curse.maven:geckolib-388172:8285794"
+    }
+
+name: "Iron Spell API"

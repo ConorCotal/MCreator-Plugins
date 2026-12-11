@@ -1,0 +1,1 @@
+.slide${field$direction}(${input$duration})

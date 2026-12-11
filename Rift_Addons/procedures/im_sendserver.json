@@ -1,0 +1,21 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "entity",
+      "check": "String"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+      "<value name=\"entity\"><block type=\"ra_custom_code\"><field name=\"code\">im_player</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "inputs": [
+      "entity"
+    ]
+  }
+}

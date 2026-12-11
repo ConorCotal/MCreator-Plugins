@@ -1,0 +1,1 @@
+java.util.Objects.toString(${field$VAR?replace("local:", "")?replace("global:", "${JavaModName}Variables.")}.getParent(), "")

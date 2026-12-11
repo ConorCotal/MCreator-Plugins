@@ -1,0 +1,1 @@
+.slideOut${field$direction}(${input$duration})

@@ -1,0 +1,3 @@
+${input$header} {
+	${statement$body}
+}

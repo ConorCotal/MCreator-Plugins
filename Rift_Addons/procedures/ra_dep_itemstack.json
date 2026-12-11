@@ -1,0 +1,23 @@
+{
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": "layout"
+    }
+  ],
+  "inputsInline": true,
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": "#3a56a5",
+  "mcreator": {
+    "toolbox_id": "dependencies",
+	"dependencies": [
+	  {
+		"name": "itemstack",
+		"type": "itemstack"
+	  }
+	],
+    "toolbox_init": [
+    ]
+  }
+}

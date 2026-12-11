@@ -1,0 +1,18 @@
+forge-1.20.1:
+  gradle: |
+    repositories {
+      maven {
+                url = "https://www.cursemaven.com"
+                content {
+                    includeGroup "curse.maven"
+                }
+            }
+    }
+    
+    dependencies {
+      modImplementation "curse.maven:forgified-fabric-api-889079:6885853"
+      modImplementation "curse.maven:txnilib-1104882:6533724"
+      modImplementation "curse.maven:immersive-messages-api-1109713:6480772"
+    }
+
+name: "Immersive Messages API"

@@ -1,0 +1,14 @@
+{
+  "id": "geckolib_bounding_box_generator",
+  "weight": 100,
+  "javaplugin": "net.nerdypuzzle.geckolibbbox.Launcher",
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "GeckoLib Bounding Box Generator",
+    "version": "1.4.2",
+    "description": "Generates rotated bounding boxes and shared per-state raycast outlines from GeckoLib models",
+    "author": "Local"
+  }
+}

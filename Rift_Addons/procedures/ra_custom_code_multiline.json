@@ -1,0 +1,20 @@
+{
+  "args0": [
+    {
+      "type": "field_multilinetext",
+      "name": "code",
+      "text": "/* Multiline */"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#1714db",
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+    ],
+    "fields": [
+      "code"
+    ]
+  }
+}

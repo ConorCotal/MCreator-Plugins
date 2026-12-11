@@ -1,0 +1,16 @@
+forge-1.20.1:
+  gradle: |
+    repositories {
+      maven {
+                url = "https://www.cursemaven.com"
+                content {
+                    includeGroup "curse.maven"
+                }
+            }
+    }
+    
+    dependencies {
+      modImplementation "curse.maven:salt-832006:5503525"
+    }
+
+name: "The Salt"

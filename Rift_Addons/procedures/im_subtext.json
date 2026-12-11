@@ -1,0 +1,38 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "settings"
+    },
+    {
+      "type": "input_value",
+      "name": "vari0"
+    },
+    {
+      "type": "input_value",
+      "name": "vari1"
+    },
+    {
+      "type": "input_value",
+      "name": "cells"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#41a396",
+  "mcreator": {
+    "toolbox_id": "im_mess",
+    "toolbox_init": [
+      "<value name=\"settings\"><block type=\"ra_code_cell_output\" collapsed=\"true\"><mutation inputs=\"5\"></mutation><value name=\"entry0\"><block type=\"ra_custom_code\"><field name=\"code\">0f</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value><value name=\"entry1\"><block type=\"ra_custom_code\" collapsed=\"true\"><field name=\"code\">,</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value><value name=\"entry2\"><block type=\"text\"><field name=\"TEXT\">Subtext</field></block></value><value name=\"entry3\"><block type=\"ra_custom_code\" collapsed=\"true\"><field name=\"code\">,</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value><value name=\"entry4\"><block type=\"ra_custom_code\"><field name=\"code\">8f</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value></block></value>",
+      "<value name=\"vari0\"><block type=\"ra_custom_code\"><field name=\"code\">subtext</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>",
+      "<value name=\"vari1\"><block type=\"ra_custom_code\"><field name=\"code\">subtext</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>",
+	  "<value name=\"cells\"><block type=\"ra_code_cell_output\" collapsed=\"true\"><mutation inputs=\"1\"></mutation><value name=\"entry0\"><block type=\"im_color\"><value name=\"cf\"><block type=\"im_chatformatting\"><field name=\"formatting\">GREEN</field></block></value></block></value></block></value>"
+    ],
+    "inputs": [
+      "settings",
+      "vari0",
+      "vari1",
+      "cells"
+    ]
+  }
+}

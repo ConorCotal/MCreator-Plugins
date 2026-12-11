@@ -1,0 +1,16 @@
+{
+  "args0": [
+    {
+      "type": "input_dummy",
+      "name": "layout"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+    ]
+  }
+}

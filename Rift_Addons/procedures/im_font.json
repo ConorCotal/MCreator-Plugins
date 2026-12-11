@@ -1,0 +1,54 @@
+{
+  "args0": [
+    {
+      "type": "field_dropdown",
+      "name": "type",
+      "options": [
+        [
+          "Custom",
+          "Custom"
+        ],
+        [
+          "Roboto",
+          "ROBOTO"
+        ],
+        [
+          "Minecrafter",
+          "MINECRAFTER"
+        ],
+        [
+          "Kalam",
+          "KALAM"
+        ],
+        [
+          "Norse",
+          "NORSE"
+        ],
+        [
+          "Anton",
+          "ANTON"
+        ]
+      ]
+    },
+    {
+      "type": "input_value",
+      "name": "custom"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "tooltip": "W Custom Code w pisz nazwę pliku .json czcionki.\nNp. \"kiwisoda\".",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+	  "<value name=\"custom\"><block type=\"ra_custom_code\"><field name=\"code\">\"kiwisoda\"</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "fields": [
+      "type"
+    ],
+    "inputs": [
+      "custom"
+    ]
+  }
+}

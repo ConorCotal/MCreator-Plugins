@@ -1,0 +1,20 @@
+{
+  "args0": [
+    {
+      "type": "input_value",
+      "name": "cf"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#138a7c",
+  "mcreator": {
+    "toolbox_id": "im_mess_cells",
+    "toolbox_init": [
+      "<value name=\"cf\"><block type=\"im_chatformatting\"><field name=\"formatting\">WHITE</field></block></value>"
+    ],
+    "inputs": [
+      "cf"
+    ]
+  }
+}

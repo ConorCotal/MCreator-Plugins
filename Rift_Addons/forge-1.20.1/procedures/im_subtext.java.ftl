@@ -1,0 +1,1 @@
+.subtext(${input$settings}, (${input$vari0}) -> ${input$vari1}${input$cells})

@@ -1,0 +1,39 @@
+{
+  "args0": [
+    {
+      "type": "field_checkbox",
+      "name": "if_statement",
+      "checked": true
+    },
+    {
+      "type": "input_value",
+      "name": "header"
+    },
+    {
+      "type": "input_statement",
+      "name": "body"
+    }
+  ],
+  "inputsInline": false,
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": "#0c8553",
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+	  "<value name=\"header\"><block type=\"ra_custom_code\"><field name=\"code\">Description</field><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+	"fields": [
+      "if_statement"
+    ],
+    "inputs": [
+      "header"
+    ],
+    "statements": [
+      {
+        "name": "body",
+        "disable_local_variables": false
+      }
+    ]
+  }
+}

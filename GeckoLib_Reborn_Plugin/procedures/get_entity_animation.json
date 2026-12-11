@@ -1,0 +1,37 @@
+{
+ "args0": [
+    {
+     "type": "field_data_list_selector",
+     "name": "entityname",
+	 "datalist": "animatedentity",
+	 "customEntryProviders": "animatedentity"
+    },
+    {
+     "type": "input_value",
+     "name": "entity",
+     "check": "Entity"
+    },
+    {
+     "type": "input_value",
+     "name": "controller",
+     "check": "String"
+    }
+],
+   "inputsInline": true,
+   "output": "String",
+   "colour": 364,
+   "mcreator": {
+     "toolbox_id": "geckolib",
+     "toolbox_init": [
+       "<value name=\"entity\"><block type=\"entity_from_deps\"></block></value>",
+       "<value name=\"controller\"><block type=\"text\"><field name=\"TEXT\">procedure</field></block></value>"
+],
+  "inputs": [
+    "entity",
+    "controller"
+   ],
+  "fields": [
+    "entityname"
+   ]
+  }
+}

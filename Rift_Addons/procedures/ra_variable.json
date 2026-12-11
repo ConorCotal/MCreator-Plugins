@@ -1,0 +1,62 @@
+{
+  "args0": [
+    {
+      "type": "field_input",
+      "name": "var",
+      "text": "String"
+    },
+    {
+      "type": "field_input",
+      "name": "name",
+      "text": "variable"
+    },
+	{
+      "type": "field_dropdown",
+      "name": "type",
+      "options": [
+        [
+          "=",
+          "="
+        ],
+		[
+          "≠",
+          "!="
+        ],
+        [
+          ";",
+          ";"
+        ],
+        [
+          " ",
+          " "
+        ]
+	  ]
+    },
+    {
+      "type": "input_value",
+      "name": "next"
+    }
+  ],
+  "inputsInline": true,
+  "output": null,
+  "colour": "#872727",
+  "extensions": [
+    "ra_custom_code_optional_next",
+    "ra_variable_register_local"
+  ],
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+	  "<field name=\"name\">variable</field>",
+      "<value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value>"
+    ],
+    "inputs": [
+      "next"
+    ],
+    "fields": [
+      "var",
+      "name",
+	  "type"
+    ]
+  }
+}

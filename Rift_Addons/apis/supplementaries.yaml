@@ -1,0 +1,18 @@
+---
+forge-1.20.1:
+  gradle: |
+    repositories {
+      maven {
+          url = "https://cursemaven.com"
+            content {
+                  includeGroup "curse.maven"
+            }
+      }
+    }
+    
+    dependencies {
+      modImplementation "curse.maven:selene-499980:9493250"
+      modImplementation "curse.maven:supplementaries-412082:9635391"
+    }
+
+name: "Supplementaries"

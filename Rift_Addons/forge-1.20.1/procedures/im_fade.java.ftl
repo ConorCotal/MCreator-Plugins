@@ -1,0 +1,1 @@
+.fade${field$fade}(${input$duration})

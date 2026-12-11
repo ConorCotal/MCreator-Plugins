@@ -1,0 +1,1 @@
+.obfuscate(ObfuscateMode.RANDOM, ${input$code})

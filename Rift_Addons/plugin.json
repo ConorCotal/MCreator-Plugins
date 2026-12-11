@@ -1,0 +1,14 @@
+{
+  "id": "riftaddons",
+  "weight": 30,
+  "minversion": 0,
+  "supportedversions": [
+    2026003
+  ],
+  "info": {
+    "name": "Rift Addons",
+    "version": "2.1.11",
+    "description": "Blockly procedure blocks, code helpers, and library integrations for MCreator 2026.3.",
+    "author": "ConorCotal"
+  }
+}

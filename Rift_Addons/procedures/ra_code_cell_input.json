@@ -1,0 +1,18 @@
+{
+  "args0": [],
+  "inputsInline": false,
+  "mutator": "ra_code_mut_mutator",
+  "previousStatement": null,
+  "nextStatement": null,
+  "colour": "#992f2f",
+  "mcreator": {
+    "toolbox_id": "custom",
+    "toolbox_init": [
+      "<mutation inputs=\"1\"></mutation>",
+	  "<value name=\"entry0\"><block type=\"ra_custom_code\"><value name=\"next\"><shadow type=\"ra_empty_code\"></shadow></value></block></value>"
+    ],
+    "repeating_inputs": [
+      "entry"
+    ]
+  }
+}

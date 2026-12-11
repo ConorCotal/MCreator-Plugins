@@ -1,0 +1,26 @@
+import_formatter:
+  priority_imports:
+    # Vanilla has its own "AnimationState" class (net.minecraft.world.entity), which collides
+    # by simple name with GeckoLib's "AnimationState" (software.bernie.geckolib.animation) used
+    # in animation controller predicates. When both are on the classpath, MCreator's import
+    # formatter can't tell which one a bare "AnimationState" reference means and errors with
+    # "reference to AnimationState is ambiguous". Pin the simple name to GeckoLib's package.
+    AnimationState: software.bernie.geckolib.animation
+
+base_templates:
+  - name: "@RESROOT/META-INF/enumextensions.json"
+    _merge_policy: override_all
+    template: modbase/enumextensions.json.ftl
+    writer: json
+    condition_any:
+      - "${w.getGElementsOfType('livingentity')?filter(e -> e.mobBehaviourType == \"Raider\")?size != 0}"
+      - "${w.hasElementsOfType('specialentity')}"
+      - "${w.getGElementsOfType('animatedentity')?filter(e -> e.mobBehaviourType == \"Raider\")?size != 0}"
+      - "${w.getGElementsOfType('animateditem')?filter(e -> e.enableArmPose)?size != 0}"
+  - name: "@RESROOT/@modid.mixins.json"
+    _merge_policy: override_all
+    template: modbase/mixin.json.ftl
+    writer: json
+    condition_any:
+      - "${w.getGElementsOfType('biome')?filter(e -> e.spawnBiome || e.spawnInCaves || e.spawnBiomeNether)?size != 0}"
+      - "${w.getWorkspace().getModElements()?filter(e -> e.getGeneratableElement().mixins?? && (e.getGeneratableElement().mixins)?has_content)?size != 0}"
